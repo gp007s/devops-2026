@@ -9,7 +9,7 @@ pipeline {
                 expression { env.BRANCH_NAME == 'main' } 
             }
             steps {
-                    echo 'Hello World'
+                    echo 'Hello World from Govind'
             }
         }
         stage('Wildcard Branch Check') {
