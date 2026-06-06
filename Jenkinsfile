@@ -3,9 +3,9 @@ pipeline {
         label 'docker-agent'
     }
     stages {
-        stage('Main Branch') {
+        stage('Testing Branch') {
             steps {
-                echo 'this is the main branch'
+                echo 'this is a test branch'
             }
         }
     }
